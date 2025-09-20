@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Dokdo&family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-dokdo: "Dokdo", system-ui;
+  --font-epilogue: "Epilogue", sans-serif;
+  --color-red: #DC5C46;
+  --color-yellow: #F8D770;
+  --color-cream: #FAF2E5;
+}
+
+body {
+  background-color: #FAF2E5;
+}
+
+.background-dot {
+  background-size: 20px 20px;
+  background-image: radial-gradient(circle, #000000 1px, rgba(0, 0, 0, 0) 1px);
+}
